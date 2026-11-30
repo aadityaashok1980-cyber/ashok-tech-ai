@@ -5,90 +5,531 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="ASHOK TECH AI builds intelligent AI solutions, automation and digital technology for a smarter world.">
+<meta name="description" content="ASHOK TECH AI - Intelligence Beyond Imagination. Building intelligent technology for a smarter world.">
 <title>ASHOK TECH AI | Intelligence Beyond Imagination</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#090909;color:#fff;line-height:1.6}
-header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #40331b}
-.logo{font-size:22px;font-weight:bold;color:#d6b56b}
-nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{text-align:center;padding:110px 20px 90px;background:radial-gradient(ellipse at top,#302311,#090909 65%)}
-.hero h1{font-size:clamp(38px,8vw,70px);color:#d6b56b;line-height:1.15}
-.hero h2{font-size:22px;margin:20px 0}
-.hero p{color:#ccc;max-width:650px;margin:15px auto}
-.btn{display:inline-block;background:#c6a15b;color:#090909;padding:13px 28px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:22px}
-section{padding:75px 8%;text-align:center}
-.section-title{font-size:34px;color:#d6b56b;margin-bottom:15px}
-.intro{color:#bbb;max-width:700px;margin:0 auto 35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:35px}
-.card{background:#151515;border:1px solid #493a20;padding:28px 20px;border-radius:12px}
-.card h3{color:#d6b56b;margin-bottom:12px}
-.card p{color:#bbb;font-size:14px}
-.about{background:#111}
-.contact a{color:#d6b56b}
-footer{padding:28px;text-align:center;background:#050505;border-top:1px solid #40331b;color:#999;font-size:13px}
-@media(max-width:600px){
-header{flex-direction:column;gap:12px}
-nav a{margin:0 7px;font-size:12px}
-.hero{padding:85px 18px}
-section{padding:60px 6%}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090909;
+  color: #f5f5f5;
+  line-height: 1.7;
+}
+
+:root {
+  --gold: #d6b56b;
+  --gold-dark: #c6a15b;
+  --black: #090909;
+  --white: #f5f5f5;
+  --muted: #c4c4c4;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(9,9,9,0.97);
+  border-bottom: 1px solid #493a20;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.lang-btn {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 8px 13px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px 100px;
+  background:
+    radial-gradient(ellipse at top, #382918 0%, #15110c 35%, #090909 75%);
+}
+
+.hero .welcome {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 72px);
+  color: var(--gold);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero h2 {
+  font-size: clamp(19px, 4vw, 27px);
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 680px;
+  margin: 0 auto 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #e4c77e, #b58a3d);
+  color: #090909;
+  padding: 14px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 22px rgba(214,181,107,0.25);
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+  scroll-margin-top: 90px;
+}
+
+.section-title {
+  color: var(--gold);
+  font-size: clamp(27px, 5vw, 36px);
+  margin-bottom: 15px;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 auto 35px;
+  font-size: 16px;
+}
+
+.about {
+  background: #111;
+}
+
+.founder {
+  margin-top: 25px;
+}
+
+.founder h3 {
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.founder p {
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 38px;
+}
+
+.card {
+  background: linear-gradient(145deg, #191919, #101010);
+  border: 1px solid #493a20;
+  padding: 30px 22px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: var(--gold);
+  font-size: 20px;
+  margin-bottom: 13px;
+}
+
+.card p {
+  color: #ddd;
+  font-size: 15px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 17px;
+  padding: 5px 12px;
+  border: 1px solid #8b713d;
+  color: var(--gold);
+  border-radius: 20px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.vision-box {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 25px;
+  border: 1px solid #493a20;
+  border-radius: 12px;
+  background: #111;
+}
+
+.vision-box p {
+  color: #e1e1e1;
+  font-size: 17px;
+}
+
+.contact {
+  background:
+    radial-gradient(ellipse at center, #302311, #090909 75%);
+  padding: 85px 7%;
+}
+
+.contact-panel {
+  max-width: 760px;
+  margin: auto;
+  padding: 42px 25px;
+  background: #151515;
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+  box-shadow: 0 0 30px rgba(214,181,107,0.10);
+}
+
+.contact .section-title {
+  margin-bottom: 20px;
+}
+
+.contact .intro {
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+
+.contact-email {
+  display: block;
+  color: var(--gold);
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+
+.contact-btn {
+  font-size: 16px;
+  padding: 15px 38px;
+  margin-top: 25px;
+}
+
+footer {
+  background: #050505;
+  border-top: 1px solid #493a20;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  color: #c5c5c5;
+  font-size: 13px;
+  margin: 5px;
+}
+
+footer .tagline {
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 85px 18px;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  .contact-panel {
+    padding: 32px 18px;
+  }
+
+  .contact .intro {
+    font-size: 15px;
+  }
+
+  .contact-email {
+    font-size: 14px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">ASHOK TECH AI</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="logo">ASHOK TECH AI</div>
+
+  <nav>
+    <a href="#home" data-en="Home" data-hi="होम">Home</a>
+    <a href="#about" data-en="About" data-hi="परिचय">About</a>
+    <a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a>
+    <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+    <button class="lang-btn" onclick="toggleLanguage()">हिंदी</button>
+  </nav>
 </header>
 
 <main>
+
 <div class="hero" id="home">
-<p>WELCOME TO THE FUTURE</p>
-<h1>ASHOK TECH AI</h1>
-<h2>Intelligence Beyond Imagination</h2>
-<p>Building intelligent solutions for a smarter world. Discover the future of Artificial Intelligence with us.</p>
-<a class="btn" href="#services">Explore Our Services</a>
+  <p class="welcome"
+     data-en="WELCOME TO THE FUTURE"
+     data-hi="भविष्य की दुनिया में आपका स्वागत है">
+     WELCOME TO THE FUTURE
+  </p>
+
+  <h1>ASHOK TECH AI</h1>
+
+  <h2>Intelligence Beyond Imagination</h2>
+
+  <p data-en="Building intelligent solutions for a smarter world. Discover the future of Artificial Intelligence with us."
+     data-hi="एक स्मार्ट दुनिया के लिए बुद्धिमान समाधान। हमारे साथ आर्टिफिशियल इंटेलिजेंस का भविष्य जानें।">
+     Building intelligent solutions for a smarter world. Discover the future of Artificial Intelligence with us.
+  </p>
+
+  <a class="btn" href="#services"
+     data-en="Explore Our Services"
+     data-hi="हमारी सेवाएँ देखें">
+     Explore Our Services
+  </a>
 </div>
 
 <section id="about" class="about">
-<h2 class="section-title">About Our Company</h2>
-<p class="intro">ASHOK TECH AI is an emerging technology brand focused on Artificial Intelligence, smart automation and innovative digital solutions.</p>
-<h3 style="color:#d6b56b">Founder & CEO</h3>
-<p>Aaditya Ashok Singh</p>
+  <h2 class="section-title"
+      data-en="About Our Company"
+      data-hi="हमारी कंपनी के बारे में">
+      About Our Company
+  </h2>
+
+  <p class="intro"
+     data-en="ASHOK TECH AI is an emerging technology brand focused on Artificial Intelligence, smart automation and innovative digital solutions."
+     data-hi="ASHOK TECH AI एक उभरता हुआ टेक्नोलॉजी ब्रांड है, जिसका लक्ष्य आर्टिफिशियल इंटेलिजेंस, स्मार्ट ऑटोमेशन और नए डिजिटल समाधान विकसित करना है।">
+     ASHOK TECH AI is an emerging technology brand focused on Artificial Intelligence, smart automation and innovative digital solutions.
+  </p>
+
+  <div class="founder">
+    <h3 data-en="Founder & CEO" data-hi="संस्थापक एवं CEO">Founder & CEO</h3>
+    <p>Aaditya Ashok Singh</p>
+  </div>
 </section>
 
 <section id="services">
-<h2 class="section-title">Our Services</h2>
-<p class="intro">Intelligent technology designed to help people and businesses grow.</p>
-<div class="grid">
-<div class="card"><h3>AI Assistant</h3><p>Smart AI assistants and conversational solutions.</p></div>
-<div class="card"><h3>AI Automation</h3><p>Intelligent workflows to simplify business operations.</p></div>
-<div class="card"><h3>AI Media Studio</h3><p>AI-powered video, content and creative solutions.</p></div>
-<div class="card"><h3>AI Software</h3><p>Modern web applications and digital products.</p></div>
-</div>
+  <h2 class="section-title"
+      data-en="Our Services"
+      data-hi="हमारी सेवाएँ">
+      Our Services
+  </h2>
+
+  <p class="intro"
+     data-en="Intelligent technology designed to help people and businesses grow."
+     data-hi="लोगों और व्यवसायों की प्रगति के लिए बनाई गई बुद्धिमान तकनीक।">
+     Intelligent technology designed to help people and businesses grow.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>AI Assistant</h3>
+      <p data-en="Smart AI assistants and conversational solutions."
+         data-hi="स्मार्ट AI असिस्टेंट और बातचीत आधारित समाधान।">
+         Smart AI assistants and conversational solutions.
+      </p>
+      <span class="status"
+            data-en="IN DEVELOPMENT"
+            data-hi="विकासाधीन">
+            IN DEVELOPMENT
+      </span>
+    </div>
+
+    <div class="card">
+      <h3>AI Automation</h3>
+      <p data-en="Intelligent workflows to simplify business operations."
+         data-hi="व्यवसाय के काम को आसान बनाने वाले स्मार्ट ऑटोमेशन।">
+         Intelligent workflows to simplify business operations.
+      </p>
+      <span class="status"
+            data-en="IN DEVELOPMENT"
+            data-hi="विकासाधीन">
+            IN DEVELOPMENT
+      </span>
+    </div>
+
+    <div class="card">
+      <h3>AI Media Studio</h3>
+      <p data-en="AI-powered video, content and creative solutions."
+         data-hi="AI आधारित वीडियो, कंटेंट और क्रिएटिव समाधान।">
+         AI-powered video, content and creative solutions.
+      </p>
+      <span class="status"
+            data-en="IN DEVELOPMENT"
+            data-hi="विकासाधीन">
+            IN DEVELOPMENT
+      </span>
+    </div>
+
+    <div class="card">
+      <h3>AI Software</h3>
+      <p data-en="Modern web applications and digital products."
+         data-hi="आधुनिक वेब एप्लिकेशन और डिजिटल प्रोडक्ट्स।">
+         Modern web applications and digital products.
+      </p>
+      <span class="status"
+            data-en="IN DEVELOPMENT"
+            data-hi="विकासाधीन">
+            IN DEVELOPMENT
+      </span>
+    </div>
+
+  </div>
 </section>
 
 <section class="about">
-<h2 class="section-title">Our Vision</h2>
-<p class="intro">To build useful and trustworthy AI technology that connects people, businesses and opportunities across the world.</p>
+  <div class="vision-box">
+    <h2 class="section-title"
+        data-en="Our Vision"
+        data-hi="हमारा विज़न">
+        Our Vision
+    </h2>
+
+    <p data-en="To shape a smarter, more connected world through innovative, accessible and trustworthy artificial intelligence. At ASHOK TECH AI, we believe technology should empower people, transform businesses and create opportunities without boundaries."
+       data-hi="नवीन, सुलभ और भरोसेमंद आर्टिफिशियल इंटेलिजेंस के माध्यम से एक स्मार्ट और जुड़ी हुई दुनिया बनाना। हमारा विश्वास है कि तकनीक लोगों को सशक्त बनाए, व्यवसायों को बदले और नए अवसर पैदा करे।">
+       To shape a smarter, more connected world through innovative, accessible and trustworthy artificial intelligence. At ASHOK TECH AI, we believe technology should empower people, transform businesses and create opportunities without boundaries.
+    </p>
+  </div>
 </section>
 
 <section id="contact" class="contact">
-<h2 class="section-title">Let's Build The Future</h2>
-<p class="intro">Have a project or business idea? Connect with ASHOK TECH AI.</p>
-<a class="btn" href="mailto:hello@ashoktechai.com">Contact Us</a>
+  <div class="contact-panel">
+
+    <h2 class="section-title"
+        data-en="Let's Build The Future"
+        data-hi="आइए भविष्य का निर्माण करें">
+        Let's Build The Future
+    </h2>
+
+    <p class="intro"
+       data-en="Have a project or business idea? Let's turn your ideas into intelligent digital solutions. Connect with ASHOK TECH AI."
+       data-hi="क्या आपके पास कोई प्रोजेक्ट या बिजनेस आइडिया है? आइए आपके विचारों को स्मार्ट डिजिटल समाधानों में बदलें। ASHOK TECH AI से जुड़ें।">
+       Have a project or business idea? Let's turn your ideas into intelligent digital solutions. Connect with ASHOK TECH AI.
+    </p>
+
+    <a class="contact-email"
+       href="mailto:hello@ashoktechai.com">
+       hello@ashoktechai.com
+    </a>
+
+    <a class="btn contact-btn"
+       href="mailto:hello@ashoktechai.com"
+       data-en="CONTACT US"
+       data-hi="संपर्क करें">
+       CONTACT US
+    </a>
+
+  </div>
 </section>
+
 </main>
 
 <footer>
-<p>© 2026 ASHOK TECH AI. All Rights Reserved.</p>
-<p>Intelligence Beyond Imagination</p>
+  <p>© 2026 ASHOK TECH AI. All Rights Reserved.</p>
+  <p class="tagline">Intelligence Beyond Imagination</p>
+  <p>Think Global. Build Smart. Grow Together.</p>
 </footer>
+
+<script>
+let currentLanguage = "en";
+
+function toggleLanguage() {
+  const elements = document.querySelectorAll("[data-en]");
+  const button = document.querySelector(".lang-btn");
+
+  if (currentLanguage === "en") {
+    currentLanguage = "hi";
+    document.documentElement.lang = "hi";
+    button.textContent = "English";
+  } else {
+    currentLanguage = "en";
+    document.documentElement.lang = "en";
+    button.textContent = "हिंदी";
+  }
+
+  elements.forEach(function(element) {
+    element.textContent = element.getAttribute(
+      "data-" + currentLanguage
+    );
+  });
+}
+</script>
+
 </body>
 </html>
